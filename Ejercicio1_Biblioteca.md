@@ -66,8 +66,11 @@ Debate:Mi compañero pensaba que buscar es menos que login por que no hay que co
 ## Fase 3 · Planning 
 
 **Velocidad del equipo:** 4 personas x 3 puntos x 2 semanas = **24 puntos**
+
 **Ordenar historias por prioridad:** HU-1,HU-9,HU-6,HU-3,HU-2,HU-4,HU-5,HU-7,HU-8
+
 **Acumulado:** 5 -> 10 -> 12 -> 15 -> 23 Despúes HU-4(28) HU-5(26) HU-7(28) HU-8(25) superan 24 puntos asi que no entran. 
+
 **Entran en el sprint:** HU-1, HU-9, HU-6, HU-3, HU-2 (**23 puntos**). Queda por debajo de la velocidad porque ninguna historia restante cabe en el punto libre. 
 
 ## Fase 4 · Development 
@@ -77,39 +80,57 @@ Debate:Mi compañero pensaba que buscar es menos que login por que no hay que co
 ## Fase 5 · Review 
 
 **HU-1**
+
 -Dado un socio sin sanciones y un libro disponible, cuando el bibliotecario registra el préstamo con el carné y el código, entonces el préstamo queda guardado con su fecha límite y el libro pasa a no disponible.
+
 -Dado un libro que ya está prestado, cuando el bibliotecario intenta registrar otro préstamo, entonces el sistema muestra "libro no disponible" y no crea el préstamo.
 
 **HU-2** 
+
 -Dado un préstamo que vence dentro de 2 días, cuando llega el momento del aviso, entonces el socio recibe un correo con el título del libro y la fecha límite.
+
 -Dado un préstamo que ya se ha devuelto, cuando llega la fecha del aviso, entonces no se envía ningún correo.
 
-**HU-3**  
+**HU-3** 
+
 -Dado un catálogo que contiene "Don Quijote", cuando el socio busca "quijote", entonces el libro aparece en los resultados indicando si está disponible.
+
 -Dado un texto de búsqueda sin coincidencias, cuando el socio busca, entonces el sistema muestra "sin resultados".
 
 **HU-4** 
+
 -Dado un libro prestado, cuando el socio lo reserva, entonces la reserva queda guardada y el socio entra en la cola en la última posición.
+
 -Dada una persona que no está dada de alta como socio, cuando intenta reservar un libro, entonces el sistema muestra un error y no crea la reserva. 
 
 **HU-5** 
+
 -Dado un préstamo sin renovar y sin reservas, cuando el socio lo renueva, entonces la fecha de devolución se amplía 15 días.
+
 -Dado un préstamo ya renovado o con una reserva de otro socio, cuando el socio intenta renovarlo, entonces el sistema lo rechaza, explica el motivo y la fecha no cambia.
 
 **HU-6**
+
 -Dados título, autor, ISBN y número de ejemplares válidos, cuando el bibliotecario da de alta el libro, entonces el libro aparece en el catálogo con sus ejemplares.
+
 -Dado un campo obligatorio vacío o un ISBN que ya existe, cuando el bibliotecario intenta darlo de alta, entonces el sistema muestra un error y no guarda el libro.
 
 **HU-7**
+
 -Dados los préstamos de un mes, cuando la directora pide el informe, entonces ve los 10 libros más prestados ordenados de mayor a menor.
+
 -Dado un mes con menos de 10 libros prestados, cuando la directora pide el informe, entonces ve solo los existentes, sin error.
 
 **HU-8** 
+
 -Dado un socio con 5 libros devueltos este año, cuando abre su historial, entonces ve esos 5 libros con sus fechas.
+
 -Dado un socio sin préstamos, cuando abre su historial, entonces ve un mensaje de que aún no ha leído ningún libro.
 
 **HU-9** 
+
 -Dado un préstamo con fecha límite pasada hace 3 días, cuando el bibliotecario registra la devolución, entonces el sistema muestra 3 días de retraso y 3 días de sanción.
+
 -Dado un código de libro sin préstamo activo, cuando el bibliotecario intenta registrar la devolución, entonces el sistema muestra un error y no registra nada.
 
 ## Fase 6 · Retrospective 
@@ -117,6 +138,7 @@ Debate:Mi compañero pensaba que buscar es menos que login por que no hay que co
 **Qué salio bien** 
 - Respondían rápido y eran muy amables. 
 - La demo salió bien y el cliente se fue contento.
+
 **Qué salio mal**
 - Las reuniones de seguimiento duraban más de una hora. 
 - Casi nadie sabía en qué había trabajado el resto. 
