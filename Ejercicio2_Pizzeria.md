@@ -44,13 +44,13 @@ Hay que programar una pantalla que muestre la dirección en un mapa con una libr
 **HU-8** | **S** 
  El nivel de complejidad es sencillo al de personalizar la carta por que solo hay reutilizar la lista y el carrito.  
 
-**HU-9**  **S**  
+**HU-9** |  **S**  
 Añadir un estado "agotado" al producto y mostralo en la lista que exite. 
 
-**HU-10**  **S**
+**HU-10** | **S**
 Es una regla de descuento sobre el precio segun el dia. 
 
-**Discrepancia (HU-3)** yo vote XL -> mi compañero voto **L** 
+**Discrepancia (HU-3)** yo vote **XL** -> mi compañero voto **L** 
 
 **Resolución con Planning Poker** 
 1. Explican su razonamiento el voto mas alto es (yo,**XL**) y quien voto mas bajo (mi comapñero, **L**). 
@@ -140,10 +140,10 @@ cuando el cliente abre la lista de ingredientes de su pizza, entonces "Pimientos
   -Cambio de opinión a mitad de sprint sobre cómo se personalizan las pizzas y hubo que rehacer pantallas. 
   -Estresado y con la sensación de que no se cudiaron las estimaciones del proyecto. 
 
-  | Acción | Responsable | Medida de éxito | Problema que resuelve |
+| Acción | Responsable | Medida de éxito | Problema que resuelve |
 |---|---|---|---|
 | Estimar en equipo con Planning Poker y dedicar un día a investigar lo desconocido antes de estimarlo | Equipo de desarrollo | Ninguna tarea del próximo sprint tarda más del doble de lo estimado | El pago con tarjeta costó el triple de lo estimado |
 | Avisar en la Daily de cualquier bloqueo que dure más de 1 día; el Scrum Master busca ayuda ese mismo día | Scrum Master | Ningún bloqueo dura más de 1 día en el próximo sprint | Bloqueados 3 días sin pedir ayuda por la documentación confusa |
 | Añadir "probado" a la Definición de Hecho: una HU no está terminada sin sus pruebas | Equipo de desarrollo | El 100 % de las HU terminadas tienen sus pruebas hechas | Sin tiempo para probar el resto |
 | Los cambios que pida Paco se apuntan en el Product Backlog para el siguiente sprint, no a mitad del sprint | Product Owner | 0 pantallas rehechas por cambios a mitad del sprint | Paco cambió de opinión a mitad del sprint |
-| Planificar el sprint sin contar con horas extra | Scrum Master | 0 horas extra y el equipo valora el estrés con menos de 3 sobre 5 en la próxima retrospectiva | Equipo estresado y estimaciones descuidadas |
+| Planificar el sprint sin contar con horas extra | Scrum Master | 0 horas extra y el equipo valora el estrés con menos de 3 sobre 5 en la próxima retrospectiva | Equipo estresado y estimaciones descuidadas | 
